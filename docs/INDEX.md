@@ -1,4 +1,10 @@
-# WWDC 2024–2026 Index
+# WWDC 2023–2026 Index
+
+## WWDC 2023
+
+| Session | Summary | PDF |
+| --- | --- | --- |
+| [WWDC 23] Beyond the basics of structured concurrency | [View Summary](reader.html?path=2023/%5BWWDC%2023%5D%20Beyond%20the%20basics%20of%20structured%20concurrency/%5BWWDC%2023%5D%20Beyond%20the%20basics%20of%20structured%20concurrency.md) | [View PDF](pdf.html?path=2023/%5BWWDC%2023%5D%20Beyond%20the%20basics%20of%20structured%20concurrency/%5BWWDC%2023%5D%20Beyond%20the%20basics%20of%20structured%20concurrency.pdf) |
 
 ## WWDC 2024
 
@@ -405,3 +411,4 @@
 | [WWDC 26] What’s new in managing Apple devices | [View Summary](reader.html?path=2026/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20managing%20Apple%20devices/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20managing%20Apple%20devices.md) | [View PDF](pdf.html?path=2026/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20managing%20Apple%20devices/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20managing%20Apple%20devices.pdf) |
 | [WWDC 26] What’s new in the Foundation Models framework | [View Summary](reader.html?path=2026/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20the%20Foundation%20Models%20framework/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20the%20Foundation%20Models%20framework.md) | [View PDF](pdf.html?path=2026/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20the%20Foundation%20Models%20framework/%5BWWDC%2026%5D%20What%E2%80%99s%20new%20in%20the%20Foundation%20Models%20framework.pdf) |
 | [WWDC 26] WidgetKit foundations | [View Summary](reader.html?path=2026/%5BWWDC%2026%5D%20WidgetKit%20foundations/%5BWWDC%2026%5D%20WidgetKit%20foundations.md) | [View PDF](pdf.html?path=2026/%5BWWDC%2026%5D%20WidgetKit%20foundations/%5BWWDC%2026%5D%20WidgetKit%20foundations.pdf) |
+| [WWDC 26] Xcode, agents, and you | [View Summary](reader.html?path=2026/%5BWWDC%2026%5D%20Xcode%2C%20agents%2C%20and%20you/%5BWWDC%2026%5D%20Xcode%2C%20agents%2C%20and%20you.md) | [View PDF](pdf.html?path=2026/%5BWWDC%2026%5D%20Xcode%2C%20agents%2C%20and%20you/%5BWWDC%2026%5D%20Xcode%2C%20agents%2C%20and%20you.pdf) |
